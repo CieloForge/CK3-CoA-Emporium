@@ -6,6 +6,7 @@ A curated repository for Crusader Kings III coat of arms (CoA) codes, featuring 
 - **Comprehensive list** of CoA codes with detailed descriptions  
 - **Searchable index** of symbols, colors, and layout patterns  
 - **Examples** of custom tweaks and optimizations  
+- **Contribution guidelines** for sharing new designs  
 
 ## Usage
 1. Clone this repository.  
