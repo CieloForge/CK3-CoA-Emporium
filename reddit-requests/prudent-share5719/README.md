@@ -29,10 +29,10 @@ The original request featured a set of intriguing—likely AI-generated—Coat o
 
 | File | Preview | Notes |
 | :--- | :--- | :--- |
-| **`coa-1.txt`** | ![CoA 1](screenshots/coa-1.png) | Faithfully adapted from reference 1. |
-| **`coa-2.txt`** | ![CoA 2](screenshots/coa-2.png) | Faithfully adapted from reference 2. |
-| **`coa-3.txt`** | ![CoA 3](screenshots/coa-3.png) | Best-effort adaptation; more limited by vanilla shapes. |
-| **`coa-4.txt`** | ![CoA 4](screenshots/coa-4.png) | Faithfully adapted from reference 4. |
+| **`coa-1.txt`** | ![CoA 1](screenshots/1.png) | Faithfully adapted from reference 1. |
+| **`coa-2.txt`** | ![CoA 2](screenshots/2.png) | Faithfully adapted from reference 2. |
+| **`coa-3.txt`** | ![CoA 3](screenshots/3.png) | Best-effort adaptation; more limited by vanilla shapes. |
+| **`coa-4.txt`** | ![CoA 4](screenshots/4.png) | Faithfully adapted from reference 4. |
 
 ---
 
